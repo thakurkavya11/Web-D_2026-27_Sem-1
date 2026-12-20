@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Navigation</title>
+    <style>
+        .container {
+            border: 2px solid black;
+            padding: 0 5px 30px;
+        }
+
+        header {
+            background-color: lightgray;
+            text-align: center;
+            padding: 12px;
+        }
+
+        header span {
+            color: rgb(73, 62, 190);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 6px 4px;
+        }
+
+        .main-nav a {
+            background-color: lightblue;
+        }
+
+        .user-nav a {
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>My <span>Website</span> Navigation</header>
+
+        <nav class="main-nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <nav class="user-nav">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </nav>
+    </div>
+</body>
+
+</html>
