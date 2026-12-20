@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f8fc;
+      padding: 15px;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 360px;
+      margin: 15px auto 0;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid #e3e5ea;
+      border-radius: 5px;
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      height: 172px;
+      object-fit: cover;
+      object-position: top;
+      background: #f0f0f0;
+      border: 1px solid #ddd;
+    }
+
+    .card h2 {
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    .description {
+      font-size: 12.5px;
+      color: #555;
+      margin-top: 7px;
+    }
+
+    .price {
+      margin-top: 9px;
+      font-size: 14px;
+    }
+
+    .new-price {
+      color: #0a6b35;
+      font-weight: bold;
+      margin-right: 8px;
+    }
+
+    .old-price {
+      color: #888;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 9px;
+      font-size: 14px;
+      color: #fff;
+      background: #0066cc;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0052a3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>ShopEasy</h1>
+  </header>
+
+  <main class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaxVF00gC6K1EKMORAh2I4gLb5rQqdDVcTevQUpEN0ZQ&s=10" alt="Green cotton T-shirt">
+    <h2>Classic Cotton T-Shirt</h2>
+    <p class="description">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+    <p class="price">
+      <span class="new-price">&#8377;799</span>
+      <del class="old-price">&#8377;1,199</del>
+    </p>
+    <button type="button">Add to Cart</button>
+  </main>
+
+</body>
+
+</html>
